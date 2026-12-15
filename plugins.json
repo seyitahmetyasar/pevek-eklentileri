@@ -1,19 +1,20 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sxyprn.com&sz=128",
-        "fileHash": "sha256-ae9b5767832babd90a017c4f50c69eb2ba9c292f5d3f82f9205c069c8086a0cf",
+        "fileHash": "sha256-bbf3837cdd6b763fb09d451036af48a027f2e6f3cca4c1f1986e3c4ea4c36b31",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/seyitahmetyasar/pevek-eklentileri",
-        "fileSize": 132290,
+        "fileSize": 132249,
         "status": 1,
         "language": "en",
         "authors": [
             "seyitahmetyasar"
         ],
         "tvTypes": [
-            "Documentary"
+            "Movie",
+            "TvSeries"
         ],
-        "version": 12005,
+        "version": 12007,
         "internalName": "SxyprnCom",
         "description": "sxyprn.com (sxyprn.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/seyitahmetyasar/pevek-eklentileri/builds/SxyprnCom.cs3",
