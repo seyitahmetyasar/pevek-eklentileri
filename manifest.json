@@ -1,0 +1,30 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.15",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "seyitahmetyasar",
+  "scrapers": [
+    {
+      "id": "watchporn",
+      "name": "WatchPorn",
+      "description": "watchporn.to — Pêvek ile üretildi",
+      "version": "12.0.8",
+      "author": "seyitahmetyasar",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/watchporn.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=watchporn.to&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
