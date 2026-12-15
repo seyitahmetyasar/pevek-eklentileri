@@ -10,5 +10,6 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/seyitahmetyasa
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/seyitahmetyasar/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
+- **sxyprn.com** — https://sxyprn.com
 - **WatchPorn** — https://watchporn.to
 
