@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "sxyprncom",
+  "name": "sxyprn.com",
+  "mainUrl": "https://sxyprn.com",
+  "lang": "en",
+  "types": ["Documentary"],
+  "iconUrl": "",
+  "version": 4,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/",
+    "method": "GET",
+    "body": null,
+    "item": "a.tdn",
+    "title": "a@text || @text",
+    "href": "@href",
+    "poster": "img@data-src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "title@text",
+    "poster": null,
+    "plot": "meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": {
+      "item": "a.tdn",
+      "title": "a@text || @text",
+      "href": "@href",
+      "poster": "img@data-src"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": "div.block_header > a.js-pop@href",
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": ["dmakalaxd.in"],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": "{mainUrl}/live"
+}
