@@ -8,9 +8,10 @@
       "id": "sxyprncom",
       "name": "sxyprn.com",
       "description": "sxyprn.com — Pêvek ile üretildi",
-      "version": "12.0.5",
+      "version": "12.0.7",
       "author": "seyitahmetyasar",
       "supportedTypes": [
+        "movie",
         "tv"
       ],
       "filename": "providers/sxyprncom.js",
